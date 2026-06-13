@@ -1,0 +1,93 @@
+¿Qué objeto se usa para imprimir texto en C++?
+cout
+5
+¿Qué palabra clave define una función en C++?
+void
+5
+¿Qué operador se usa para asignar un valor a una variable?
+=
+5
+¿Qué tipo de dato representa verdadero o falso en C++?
+bool
+5
+¿Qué estructura se usa para repetir instrucciones mientras una condición sea verdadera?
+while
+10
+¿Qué estructura se usa para recorrer elementos de una colección?
+for
+10
+¿Qué método devuelve la cantidad de elementos de un vector?
+size()
+10
+¿Qué método agrega un elemento al final de un vector?
+push_back()
+10
+¿Qué palabra clave permite tomar decisiones en C++?
+if
+5
+¿Qué palabra clave representa una condición alternativa?
+else
+5
+¿Qué operador lógico representa Y?
+&&
+10
+¿Qué operador lógico representa O?
+||
+10
+¿Qué operador lógico representa negación?
+!
+10
+¿Cómo se llama el contenedor dinámico más usado de la STL?
+vector
+10
+¿Cómo se llama la colección que almacena elementos únicos ordenados?
+set
+10
+¿Qué función convierte texto a entero en C++?
+stoi()
+10
+¿Qué función convierte un número a texto en C++?
+to_string()
+10
+¿Qué símbolo inicia un comentario de una línea en C++?
+//
+5
+¿Qué directiva se usa para incluir bibliotecas?
+#include
+10
+¿Qué objeto permite leer datos desde teclado?
+cin
+10
+¿Qué biblioteca contiene funciones matemáticas avanzadas?
+cmath
+10
+¿Qué operador calcula el resto de una división?
+%
+10
+¿Qué operador se usa para incrementar una variable?
+++
+10
+¿Qué clase permite abrir archivos en C++?
+fstream
+15
+¿Qué método lee una línea completa desde un archivo?
+getline
+15
+¿Qué operador se usa para escribir en un flujo de salida?
+<<
+15
+¿Qué palabra clave maneja excepciones?
+try
+15
+¿Qué bloque captura una excepción?
+catch
+15
+¿Qué palabra clave crea una clase?
+class
+15
+¿Cómo se llama el constructor por defecto de una clase?
+constructor
+20
+¿Qué extensión tienen normalmente los archivos fuente de C++?
+.cpp
+5
